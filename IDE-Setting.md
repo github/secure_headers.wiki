@@ -1,6 +1,6 @@
 We use [Sublime Text 3](https://www.sublimetext.com/3) Editor.
 
-## must required settings
+## Must Required Settings
 goto SublimeText3: `Preferences -> Settings` and add following lines
 
 `"tab_size": 2,`
